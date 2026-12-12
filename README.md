@@ -145,5 +145,5 @@ write memory
 ## Cara Membuka
 
 1. Install Cisco Packet Tracer.
-2. Buka file `[nama-file].pkt`.
+2. Buka file `Firewall.pkt`.
 3. Buka CLI pada masing-masing perangkat untuk melihat konfigurasi, lalu uji dengan ping.
